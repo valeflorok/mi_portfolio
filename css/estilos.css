@@ -836,12 +836,14 @@ header {
   }
 }
 
-/* Ajuste del botón de modo oscuro en celulares */
 @media (max-width: 768px) {
+  .encabezado {
+    width: 100%;
+  }
+
   .theme-toggle {
-    position: absolute;
-    top: 10px;
-    right: 18px;
-    z-index: 1001;
+    margin-left: auto;
+    position: static;
+    flex-shrink: 0;
   }
 }
